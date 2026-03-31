@@ -1,0 +1,9 @@
+{
+  "project": "ap7-product-description-writer",
+  "techStack": ["next.js", "typescript", "tailwind", "shadcn-ui"],
+  "conventions": {
+    "fileNaming": "kebab-case",
+    "componentNaming": "PascalCase",
+    "importAlias": "@/*"
+  }
+}
